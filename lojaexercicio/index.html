@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loja Oficial</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Nightfall Echoes</h1>
+      <p class="subtitle">Loja Online Oficial da Banda</p>
+    </header>
+
+    <main>
+      <!-- Secção de filtro por categoria -->
+      <section id="filter-section">
+        <h2>Filtrar por Categoria</h2>
+        <select id="category-filter">
+          <option value="">Todas as Categorias</option>
+        </select>
+      </section>
+
+      <!-- Mensagem de erro, caso o catalog.json não carregue -->
+      <p id="error-message" class="error-message" hidden>
+        Não foi possível carregar o catálogo de produtos. Por favor tente
+        novamente mais tarde.
+      </p>
+
+      <!-- Lista de produtos, preenchida dinamicamente via fetch -->
+      <section id="product-list">
+        <!-- Produtos serão carregados aqui via JavaScript -->
+      </section>
+
+      <!-- Calculadora de valor total -->
+      <section id="calculator-section">
+        <h2>Calculadora de Valor Total</h2>
+        <p class="calculator-hint">
+          Define a quantidade em cada produto que queres e clica em "Calcular
+          Total".
+          <!-- ... código anterior ... -->
+          <button id="calculate-btn">Calcular</button>
+        </p>
+
+        <div id="total-result">Total:</div>
+      </section>
+      <!-- Lightbox para visualização -->
+
+      <div id="lightbox-overlay" class="lightbox-overlay">
+        <div id="lightbox-box">
+          <span id="lightbox-close">&times;</span>
+          <img id="lightbox-image" src="" alt="" />
+          <h3 id="lightbox-name">produto</h3>
+          <p id="lightbox-description"></p>
+          <span id="lightbox-price"></span>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Todos os direitos reservados.</p>
+    </footer>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

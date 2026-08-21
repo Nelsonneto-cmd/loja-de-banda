@@ -1,0 +1,42 @@
+{
+  "categories": [
+    { "id": "cds", "name": "CDs" },
+    { "id": "vinis", "name": "Vinis" },
+    { "id": "merch", "name": "Merchandise" }
+  ],
+  
+  "products": [
+    {
+      "id": "1",
+      "name": "Nightfall Echoes",
+      "description": "O primeiro álbum",
+      "price": "15.99",
+      "category": "cds",
+      "image": "img/shopping-cart-with-cassette-tapes-black-earphone-white-background.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Nightfall Echoes - Ao Vivo",
+      "description": "Gravação ao vivo do concerto de encerramento da digressão",
+      "price": "17.50",
+      "category": "cds",
+      "image": "img/jakob-rosen-KA1WM_yQGF8-unsplash.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Nightfall Echoes - Reflections (Vinil)",
+      "description": "Edição especial em vinil colorido do álbum 'Reflections'",
+      "price": "29.99",
+      "category": "vinis",
+      "image": "img/top-view-radio-items-arrangement.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Vinil Duplo - Anthology",
+      "description": "Coletânea em vinil duplo com os maiores êxitos",
+      "price": "34.99",
+      "category": "vinis",
+      "image": "img/brett-jordan-SssdoXhhtJw-unsplash.jpg"
+    }
+  ]
+}
